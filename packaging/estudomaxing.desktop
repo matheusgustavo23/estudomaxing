@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Estudomaxing
+Comment=Pomodoro, checklist, calendário, curso e conquistas para estudar
+Exec=estudomaxing
+Icon=estudomaxing
+Categories=Education;
+Keywords=estudos;pomodoro;checklist;
+Terminal=false
+StartupWMClass=estudomaxing
