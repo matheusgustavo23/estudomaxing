@@ -1,23 +1,23 @@
 # Estudomaxing
 
-App de estudos para Linux com visual inspirado no Minecraft: **Pomodoro**, **checklist do dia**, **notas**, **calendário**, **trilha de curso** e **conquistas**. GTK 3 nativo em Python, sem navegador embutido: usa uns **50 MB de RAM** e menos de 0,5% de CPU em uso normal.
+App de estudos para Linux com visual inspirado no Minecraft. Tem Pomodoro, checklist do dia, notas, calendário, trilha de curso e conquistas. É feito em Python com GTK 3, sem navegador embutido, e usa cerca de 50 MB de RAM e menos de 0,5% de CPU em uso normal.
 
 | Estudo | Dashboard |
 |---|---|
 | ![Estudo](docs/screenshots/estudo.png) | ![Dashboard](docs/screenshots/dashboard.png) |
-| **Calendário** | **Curso** |
+| Calendário | Curso |
 | ![Calendário](docs/screenshots/calendario.png) | ![Curso](docs/screenshots/curso.png) |
 
 ## O que tem
 
-- **Pomodoro** com foco, pausa e pausa longa a cada N focos, relógio pixelado, aviso sonoro e notificação do desktop.
-- **Checklist por dia** com matérias coloridas, "trazer pendentes" do dia anterior e tempo de foco ligado a cada tarefa.
-- **Meta diária** de pomodoros com barra de progresso.
-- **Dashboard**: tempo por matéria, últimos 7 dias, sequência de dias estudando.
-- **Calendário** do mês com a intensidade de estudo de cada dia; clicar no dia abre o checklist dele.
-- **Curso**: importe um plano de aulas (JSON), veja a próxima aula, puxe aulas para o checklist do dia e acompanhe o ritmo necessário até a data final das férias.
-- **Conquistas** (18) com aviso no canto da tela.
-- **Backup**: cópia automática diária (últimos 14 dias), exportar e importar JSON, exportar planilha CSV.
+- Pomodoro com foco, pausa e pausa longa a cada N focos, relógio pixelado, aviso sonoro e notificação do desktop.
+- Checklist por dia, com matérias coloridas e o tempo de foco ligado a cada tarefa. O botão "Trazer pendentes" move para hoje o que ficou sem fazer.
+- Meta diária de pomodoros, com barra de progresso.
+- Dashboard com o tempo por matéria, os últimos 7 dias e a sequência de dias estudando.
+- Calendário do mês com a intensidade de estudo de cada dia. Clicar no dia abre o checklist dele.
+- Curso: você importa um plano de aulas em JSON, vê a próxima aula, puxa aulas para o checklist do dia e acompanha o ritmo necessário até a data final das férias.
+- 18 conquistas, com aviso no canto da tela.
+- Backup automático diário (os 14 mais recentes), exportação e importação em JSON e exportação em CSV.
 
 ## Instalar
 
@@ -30,7 +30,7 @@ chmod +x Estudomaxing-*-x86_64.AppImage
 ./Estudomaxing-*-x86_64.AppImage
 ```
 
-Este AppImage é **"fino"**: leva o app e a fonte, mas usa o **Python 3, PyGObject, GTK 3 e pycairo do sistema**. Se faltar algo, ele avisa como instalar:
+Este AppImage leva o app e a fonte, mas usa o Python 3, o PyGObject, o GTK 3 e o pycairo que já estão no sistema. Se faltar algum, ele avisa e mostra como instalar:
 
 ```bash
 sudo pacman -S python python-gobject python-cairo gtk3                       # Arch / EndeavourOS
@@ -58,7 +58,7 @@ Tudo fica em `~/.config/estudomaxing/` (`estudomaxing.json` e a pasta `backups/`
 
 ## Minecraft
 
-O projeto **não distribui nenhum arquivo do Minecraft**. Se o jogo estiver instalado na máquina (`~/.minecraft` ou PrismLauncher), o app lê **localmente** sons e texturas dele (clique, conquista, bloco de terra, molduras e ícones dos avisos) e guarda um cache pequeno em `~/.cache/estudomaxing/`. Sem o jogo, usa sons sintetizados e uma terra própria. Os screenshots acima foram tirados nesse modo.
+O projeto não distribui nenhum arquivo do Minecraft. Se o jogo estiver instalado na máquina (`~/.minecraft` ou PrismLauncher), o app lê os sons e as texturas dele localmente (clique, conquista, bloco de terra, molduras e ícones dos avisos) e guarda um cache pequeno em `~/.cache/estudomaxing/`. Sem o jogo, usa sons sintetizados e uma terra própria. Os screenshots acima foram tirados assim.
 
 Projeto de fã, sem relação com a Mojang Studios ou a Microsoft. "Minecraft" é marca registrada da Mojang Studios.
 
