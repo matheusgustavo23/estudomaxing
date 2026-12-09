@@ -62,6 +62,10 @@ O projeto **não distribui nenhum arquivo do Minecraft**. Se o jogo estiver inst
 
 Projeto de fã, sem relação com a Mojang Studios ou a Microsoft. "Minecraft" é marca registrada da Mojang Studios.
 
+## Licença
+
+O código é distribuído sob a licença [MIT](LICENSE). A fonte Monocraft, em `fonts/`, tem licença própria (SIL OFL 1.1).
+
 ## Créditos
 
 - Fonte [Monocraft](https://github.com/IdreesInc/Monocraft), licença SIL OFL 1.1 (em `fonts/LICENSE-Monocraft.txt`).

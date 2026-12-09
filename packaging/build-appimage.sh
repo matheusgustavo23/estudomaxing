@@ -14,6 +14,7 @@ cp -r fonts "$APPDIR/usr/share/estudomaxing/"
 cp packaging/AppRun "$APPDIR/AppRun"; chmod +x "$APPDIR/AppRun"
 cp packaging/estudomaxing.desktop "$APPDIR/estudomaxing.desktop"
 cp icon.png "$APPDIR/estudomaxing.png"; cp icon.png "$APPDIR/.DirIcon"
+cp LICENSE "$APPDIR/usr/share/estudomaxing/LICENSE"
 
 if [ ! -x "$TOOL" ]; then
     curl -fsSL -o "$TOOL" https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
